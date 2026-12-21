@@ -1,1 +1,2 @@
 Hello from the web
+Updated from terminal
